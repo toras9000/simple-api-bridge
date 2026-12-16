@@ -1,0 +1,6 @@
+@simple_api_bridge_HostAddress = http://localhost:5033
+
+GET {{simple_api_bridge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
